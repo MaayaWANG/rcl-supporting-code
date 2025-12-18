@@ -1,0 +1,42 @@
+n 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  Naive  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  RC  | est fun  glasso  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  RC  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  RC  | est fun  tapering  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  True  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  Naive  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  RC  | est fun  glasso  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  RC  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  RC  | est fun  tapering  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  True  | est fun  known  Lasso
+runs completed in:  15.75  seconds
+results updated
+
+runs completed in:  17.26  seconds
+results updated
+
+runs completed in:  16.69  seconds
+results updated
+
+runs completed in:  17.88  seconds
+results updated
+n 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  Naive  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  RC  | est fun  glasso  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  RC  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  RC  | est fun  tapering  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  block  | family  gaussian  | estimator  True  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  Naive  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  RC  | est fun  glasso  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  RC  | est fun  known  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  RC  | est fun  tapering  Lasson 700 p  1000  | tNSR  0.33  | rho  0.7  | k  2  | beta  2  | structure  diag  | family  gaussian  | estimator  True  | est fun  known  Lasso
+runs completed in:  17.82  seconds
+results updated
+
+runs completed in:  17.99  seconds
+results updated
+
+runs completed in:  18.3  seconds
+results updated
+
+runs completed in:  18.72  seconds
+results updated
+
+runs completed in:  20.67  seconds
+results updated
+
+runs completed in:  20.81  seconds
+results updated
+
+runs completed in:  21.24  seconds
+results updated
+
+runs completed in:  21.45  seconds
+results updated
+
+runs completed in:  21.93  seconds
+results updated
+
+runs completed in:  29.45  seconds
+results updated

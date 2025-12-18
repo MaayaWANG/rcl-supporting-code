@@ -1,0 +1,4 @@
+﻿n,p,tnsr,rho,beta,family,k,structure,kappa
+700,500,0.5,0.6,2,gaussian,2,blockU,NA
+700,545,0.5,0.7,2,gaussian,2,Sig_x.csv,NA
+700,545,0.5,0.7,2,gaussian,2,Sig_x2.csv,NA
